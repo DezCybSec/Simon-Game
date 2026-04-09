@@ -1,0 +1,90 @@
+1️⃣ C’est quoi ?
+
+C’est un mini jeu Simon qui utilise une DRAM minimaliste 4 bits pour stocker temporairement la séquence de couleurs/boutons.
+
+Chaque bit de la DRAM correspond à l’état d’une LED (ou d’un bouton).
+Le jeu montre une séquence lumineuse aléatoire que le joueur doit reproduire.
+Si le joueur se trompe → fin du tour.
+
+💡 C’est une version éducative de Simon, où le stockage temporaire est explicitement visible via LEDs et microcontrôleur.
+
+2️⃣ À quoi ça sert ?
+Apprentissage pratique : comprendre la DRAM et la mémoire volatile.
+Programmation : interaction Arduino + LED + boutons.
+Mémoire humaine vs mémoire machine : montre comment la mémoire stocke des informations temporaires.
+Projet pédagogique : idéal pour faire comprendre la RAM aux étudiants ou amateurs d’électronique.
+Fun + éducatif : c’est un jeu que tout le monde reconnaît et peut tester.
+3️⃣ Comment le réaliser ?
+
+Matériel nécessaire :
+
+Arduino (Uno ou Nano)
+4 LEDs de couleurs différentes
+4 boutons poussoirs
+4 condensateurs (1–10 µF)
+4 transistors MOSFET ou BJT
+4 résistances (10 kΩ – 100 kΩ)
+Breadboard + fils
+
+Schéma de base :
+
+Chaque LED est reliée à la sortie d’un flip-flop DRAM (condensateur + transistor).
+Chaque bouton correspond à une entrée pour écrire 1 ou 0 dans la DRAM.
+Arduino génère la séquence aléatoire et rafraîchit la DRAM.
+LEDs affichent la séquence → joueur répète via boutons → Arduino compare avec DRAM → score + feedback.
+
+Code Arduino :
+
+Génération aléatoire de la séquence
+Écriture dans DRAM (via sortie numérique et flip-flops)
+Lecture de la séquence pour vérification
+Gestion du score et reset
+4️⃣ 10 fonctionnalités possibles
+Séquence aléatoire de LEDs (1–4 bits)
+Vérification du clic du joueur
+Affichage du score en temps réel
+Rafraîchissement automatique de la DRAM pour maintenir la séquence
+Niveau de difficulté progressif (longueur de séquence augmente)
+Bouton “reset” pour recommencer
+Indication LED de victoire / défaite
+Mode “démo” où Arduino joue tout seul
+Stockage temporaire du meilleur score (volatile)
+Affichage du temps de réaction du joueur
+5️⃣ Comment le vendre et où ; combien ?
+
+Cibles :
+
+Débutants en électronique
+Clubs scolaires et makerspaces
+Fablabs et enseignants STEM
+
+Comment vendre :
+
+Kit DIY (avec Arduino, LEDs, boutons, condensateurs, résistances, breadboard)
+Tutoriel + code inclus
+Vidéo démonstrative
+
+Plateformes :
+
+Etsy / eBay (kit physique)
+Itch.io ou Gumroad (tutoriel + code)
+Kickstarter pour version éducative
+
+Prix conseillé :
+
+Kit physique simple : 25–40 €
+Tutoriel + code seul : 5–10 €
+6️⃣ En combien de temps le réaliser ?
+Matériel + schéma : 1–2 jours
+Montage et câblage sur breadboard : 1 jour
+Programmation Arduino (séquence, DRAM, score) : 2–3 jours
+Tests et démos : 1–2 jours
+
+Total : 5–8 jours pour un prototype fonctionnel
+
+7️⃣ Où exposer ton projet ?
+Instagram / TikTok → vidéos courtes + démonstration
+LinkedIn → publication technique pour makers et éducateurs
+Medium / Dev.to → article détaillé avec schéma + code
+Hackster.io / Instructables → tutoriel DIY complet
+YouTube → vidéo tutorielle ou démonstration interactive
